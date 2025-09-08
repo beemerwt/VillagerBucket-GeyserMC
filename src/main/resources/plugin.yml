@@ -1,0 +1,15 @@
+name: VillagerInABucket
+main: com.github.beemerwt.VillagerInABucketPlugin
+version: 1.0.0
+api-version: 1.21
+depend: ["Geyser-Spigot"]
+
+commands:
+  vibbucket:
+    description: Give a bucket with CustomModelData for testing
+    usage: /vibbucket <plains|desert|savanna|snow|swamp|zombie|trader|id>
+    permission: vib.give
+
+permissions:
+  vib.give:
+    default: op
